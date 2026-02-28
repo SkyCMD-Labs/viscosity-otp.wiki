@@ -18,7 +18,7 @@ Viscosity OTP works with any CLI tool that outputs a TOTP code to stdout. Below 
 
 ### Configuration
 
-```
+```bash
 defaults write net.skycmd.viscosity-otp "<connection-name>" "/usr/local/bin/op item get <uuid> --otp"
 ```
 
@@ -38,7 +38,7 @@ When you connect, `op item get` fetches the TOTP code. If you have desktop app i
 
 ### Configuration
 
-```
+```bash
 defaults write net.skycmd.viscosity-otp "<connection-name>" "/usr/local/bin/bw get totp <item>"
 ```
 
@@ -55,7 +55,7 @@ Where `<item>` is the item name, ID, or search term.
 
 ### Configuration
 
-```
+```bash
 defaults write net.skycmd.viscosity-otp "<connection-name>" "keepassxc-cli show -t <database-path> <entry-name>"
 ```
 
@@ -73,7 +73,7 @@ defaults write net.skycmd.viscosity-otp "<connection-name>" "keepassxc-cli show 
 
 ### Configuration
 
-```
+```bash
 defaults write net.skycmd.viscosity-otp "<connection-name>" "oathtool --totp --base32 <secret>"
 ```
 
@@ -84,13 +84,13 @@ defaults write net.skycmd.viscosity-otp "<connection-name>" "oathtool --totp --b
 
 You can store the secret in macOS Keychain and retrieve it at runtime:
 
-```
+```bash
 security add-generic-password -a "my-vpn-totp" -s "my-vpn-totp" -w "<secret>"
 ```
 
 Then configure:
 
-```
+```bash
 defaults write net.skycmd.viscosity-otp "<connection-name>" "oathtool --totp --base32 \$(security find-generic-password -a my-vpn-totp -w)"
 ```
 
@@ -106,13 +106,13 @@ You can use any script or command as long as it:
 
 ### Example: Custom Script
 
-```
+```bash
 defaults write net.skycmd.viscosity-otp "<connection-name>" "/path/to/my-otp-script.sh"
 ```
 
 Where `my-otp-script.sh` might be:
 
-```sh
+```bash
 #!/bin/bash
 # Fetch OTP from a custom API
 curl -s https://internal.example.com/api/otp?vpn=my-vpn
