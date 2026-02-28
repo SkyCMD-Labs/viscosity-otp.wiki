@@ -45,4 +45,5 @@ To update, simply replace `BeforeConnect.applescript` with the new version. Afte
 2. For each connection, **clear** the Before Connect Script and **re-select** the updated file
 3. Save
 
-> **Important:** Viscosity caches Before Connect scripts. You **must** clear and re-add the script after updating, or Viscosity will continue running the old version.
+> [!Important]
+> Viscosity caches Before Connect scripts. You **must** clear and re-add the script after updating, or Viscosity will continue running the old version.
