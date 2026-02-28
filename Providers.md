@@ -13,7 +13,8 @@ Viscosity OTP works with any CLI tool that outputs a TOTP code to stdout. Below 
 2. Right-click the item containing your VPN OTP
 3. Select **Copy UUID**
 
-> **Note:** If "Copy UUID" isn't visible, go to **1Password** → **Settings** → **Advanced** and enable **Developer** experience.
+> [!NOTE]
+> If "Copy UUID" isn't visible, go to **1Password** → **Settings** → **Advanced** and enable **Developer** experience.
 
 ### Configuration
 
