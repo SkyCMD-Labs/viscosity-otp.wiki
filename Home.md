@@ -2,7 +2,7 @@
 
 ## How It Works
 
-Viscosity 1.10.5+ supports [challenge response](https://www.sparklabs.com/support/kb/article/applescript-support/) in Before Connect scripts. This project provides a single AppleScript (`BeforeConnect.applescript`) that:
+Viscosity 1.10.5+ ([blog/release note](https://www.sparklabs.com/blog/viscosity-for-mac-windows-version-1-10-5/)) supports challenge response in Before Connect scripts. This project provides a single AppleScript (`BeforeConnect.applescript`) that:
 
 1. Reads the VPN connection name from Viscosity
 2. Looks up a shell command mapped to that connection in macOS preferences
